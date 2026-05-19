@@ -1,0 +1,6 @@
+{
+  "name": "AllerLens",
+  "description": "Pindai menu makanan untuk mendeteksi alergen menggunakan AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
