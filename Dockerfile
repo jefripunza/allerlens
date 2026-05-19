@@ -41,4 +41,4 @@ EXPOSE 3000
 USER deno
 
 # Run the standalone Next.js server using Deno
-CMD ["deno", "run", "-A", "server.js"]
+CMD ["deno", "run", "-A", "--unstable-detect-cjs", "server.js"]
